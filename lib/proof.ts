@@ -44,12 +44,13 @@ export interface CaseProof {
 export const STUDIO_STATS: ProofStat[] = [
   { value: "12+", label: "years across product, brand, and growth" },
   { value: "1,200+", label: "projects and clients served" },
-  // CaughtSlipping shipped to the Chrome Web Store on 2026-08-13; the other
-  // three are still in beta. Keep this split honest as each one lands.
+  // CaughtSlipping shipped 2026-08-13, InSpiritInTruth 2026-08-27 and tapa.
+  // 2026-09-08; Hakkan is still in beta. Figures as of 2026-12-09. Keep this
+  // split honest as each one lands.
   {
     value: "4",
     label: "products of our own",
-    detail: "one live, three in beta",
+    detail: "three live, one in beta",
   },
 ];
 
