@@ -51,6 +51,12 @@ const nextConfig = {
   // Duplicate paths are covered: pages declare trailing-slash canonical URLs,
   // and trailingSlash still shapes generated links. Only the redirect goes.
   skipTrailingSlashRedirect: true,
+  // Records that this app was moved to 16.5.1 by the security upgrade agent
+  // rather than a routine dependency bump. Set by `next upgrade
+  // --agent=security`, per that tool's handoff instructions.
+  experimental: {
+    agentUpgrade: "security",
+  },
   // Image optimisation needs a Node runtime, which server mode gives us — sharp
   // resizes and re-encodes on demand, then caches. If this ever moves to
   // `output: "export"`, optimisation is unavailable and `unoptimized: true` has
